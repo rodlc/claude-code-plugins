@@ -1,0 +1,11 @@
+{
+  "name": "rodlc-plugins",
+  "owner": { "name": "rodlc" },
+  "plugins": [
+    {
+      "name": "rodlc-toolkit",
+      "source": ".",
+      "description": "ASCII diagrams, quality audits, document generation (xlsx/pdf/pptx/docx), YouTube transcripts, and security hooks"
+    }
+  ]
+}

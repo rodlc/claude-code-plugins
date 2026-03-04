@@ -1,0 +1,15 @@
+[submodule "mcp-servers/mcp-notion-server"]
+	path = mcp-servers/mcp-notion-server
+	url = git@github.com:rodlc/mcp-notion-server.git
+[submodule "mcp-servers/Gmail-MCP-Server"]
+	path = mcp-servers/Gmail-MCP-Server
+	url = git@github.com:rodlc/Gmail-MCP-Server.git
+[submodule "mcp-servers/google-calendar-mcp"]
+	path = mcp-servers/google-calendar-mcp
+	url = git@github.com:rodlc/google-calendar-mcp.git
+[submodule "mcp-servers/mcp-memory-service"]
+	path = mcp-servers/mcp-memory-service
+	url = git@github.com:rodlc/mcp-memory-service.git
+[submodule "mcp-servers/mcp-raycast-clipboard"]
+	path = mcp-servers/mcp-raycast-clipboard
+	url = git@github.com:rodlc/mcp-raycast-clipboard.git

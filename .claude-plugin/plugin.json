@@ -1,0 +1,7 @@
+{
+  "name": "rodlc-toolkit",
+  "description": "ASCII diagrams, quality audits, YouTube transcripts, security hooks, and MCP servers (Notion, Gmail, Google Calendar, Memory, Raycast) — config optimisée issue de la formation rodlc",
+  "version": "1.0.0",
+  "author": { "name": "rodlc" },
+  "mcpServers": "./.mcp.json"
+}

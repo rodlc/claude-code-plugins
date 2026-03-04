@@ -1,0 +1,45 @@
+{
+  "mcpServers": {
+    "notion": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/mcp-servers/mcp-notion-server/build/index.js"
+      ],
+      "env": {
+        "NOTION_API_TOKEN": "${NOTION_API_TOKEN}",
+        "NOTION_MARKDOWN_CONVERSION": "true"
+      }
+    },
+    "gmail": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/mcp-servers/Gmail-MCP-Server/dist/index.js"
+      ],
+      "env": {
+        "GMAIL_OAUTH_PATH": "${GMAIL_OAUTH_PATH}",
+        "GMAIL_CREDENTIALS_PATH": "${GMAIL_CREDENTIALS_PATH}"
+      }
+    },
+    "google-calendar": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/mcp-servers/google-calendar-mcp/build/index.js"
+      ],
+      "env": {
+        "GOOGLE_OAUTH_CREDENTIALS": "${GOOGLE_OAUTH_CREDENTIALS}"
+      }
+    },
+    "memory-service": {
+      "type": "http",
+      "url": "${MEMORY_SERVICE_URL:-http://127.0.0.1:4242/mcp}"
+    },
+    "mcp-raycast-clipboard": {
+      "disabled": true,
+      "command": "bun",
+      "args": [
+        "run",
+        "${CLAUDE_PLUGIN_ROOT}/mcp-servers/mcp-raycast-clipboard/src/index.ts"
+      ]
+    }
+  }
+}
