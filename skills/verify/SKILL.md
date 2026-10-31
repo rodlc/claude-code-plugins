@@ -30,8 +30,8 @@ For each deliverable, generate and run automated tests:
 | Fichier modifié | `Read` | Contains expected content/sections |
 | Contenu spécifique | `Grep` | Pattern found (≥1 match) |
 | Absence de pattern | `Grep` | 0 matches |
-| MCP Memory créé/modifié | `search_by_tag` or `retrieve_memory` | Content matches expected |
-| MCP Memory supprimé | `search_by_tag` | 0 results |
+| MCP Memory créé/modifié | `memory_search` (query or tags) | Content matches expected |
+| MCP Memory supprimé | `memory_search` with tags | 0 results |
 | Frontmatter YAML | `Read` lines 1-3 | `---` + required fields present |
 | Skill/command runtime | (skip) | Mark ⏳ — not statically testable |
 
